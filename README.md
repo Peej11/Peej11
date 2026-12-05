@@ -4,21 +4,21 @@
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                5307 commits        ██████░░░░░░░░░░░░░░░░░░░   24.32 % 
-🌆 Daytime                6828 commits        ████████░░░░░░░░░░░░░░░░░   31.29 % 
-🌃 Evening                8149 commits        █████████░░░░░░░░░░░░░░░░   37.34 % 
-🌙 Night                  1537 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   07.04 % 
+🌞 Morning                2247 commits        █████░░░░░░░░░░░░░░░░░░░░   21.72 % 
+🌆 Daytime                3015 commits        ███████░░░░░░░░░░░░░░░░░░   29.15 % 
+🌃 Evening                4574 commits        ███████████░░░░░░░░░░░░░░   44.22 % 
+🌙 Night                  508 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   04.91 % 
 ```
-📅 **I'm Most Productive on Tuesday** 
+📅 **I'm Most Productive on Monday** 
 
 ```text
-Monday                   3187 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.61 % 
-Tuesday                  3702 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.97 % 
-Wednesday                3348 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.34 % 
-Thursday                 3259 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.94 % 
-Friday                   3237 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.83 % 
-Saturday                 2742 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.57 % 
-Sunday                   2346 commits        ███░░░░░░░░░░░░░░░░░░░░░░   10.75 % 
+Monday                   1651 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.96 % 
+Tuesday                  1646 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.91 % 
+Wednesday                1447 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.99 % 
+Thursday                 1242 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.01 % 
+Friday                   1590 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.37 % 
+Saturday                 1486 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.37 % 
+Sunday                   1282 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.39 % 
 ```
 
 
